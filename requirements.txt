@@ -1,8 +1,6 @@
-streamlit
 fastapi
 uvicorn
 python-dotenv
-groq
 pydantic
 requests
 PyPDF2
@@ -10,10 +8,4 @@ langchain
 langchain-community
 langchain-text-splitters
 langchain-groq
-sentence-transformers
 faiss-cpu
-torch
-torchvision
-torchaudio
-pandas
-numpy
